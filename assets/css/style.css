@@ -1,0 +1,32 @@
+body {
+  width: 450px;
+  background-image: url("/assets/img/sfondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  text-align: center;
+}
+
+header {
+  background-color: aqua;
+  padding: 15px;
+  box-sizing: 50px;
+  margin: 10px;
+  color: white;
+  text-shadow: 10px;
+}
+
+.logo {
+  width: 300px;
+  height: auto;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 25px;
+}
+
+.mytable {
+  margin-left: auto;
+  margin-right: auto;
+}
